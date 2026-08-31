@@ -1,5 +1,7 @@
 ﻿namespace mvc.Repository
 {
+    // !!! https://github.com/sunmeat/aspnetcore_repository2 !!! покращена версія
+    
     // інтерфейс визначає контракт для роботи з даними сутності Student.
     // він винесений в окремий namespace, щоб чітко відокремити шар репозиторію
     // від контролерів, моделей та контексту БД – це сприяє чистій архітектурі.
@@ -40,8 +42,9 @@
     }
 }
 
-/*
- * навіщо взагалі цей інтерфейс?
+// !!! https://github.com/sunmeat/aspnetcore_repository2 !!! покращена версія
+
+/* навіщо взагалі цей інтерфейс?
 
 1) відокремлення відповідальностей.
 контролер не працює напряму з DbContext, а тільки через абстракцію (IRepository).
@@ -61,3 +64,5 @@
 // якщо завтра з'явиться Teacher, Course тощо – доведеться створювати нові інтерфейси (ITeacherRepository, ICourseRepository) і дублювати код.
 // набагато кращим рішенням є універсальний (generic) репозиторій:
 // public interface IRepository<T> where T : class
+
+// !!! https://github.com/sunmeat/aspnetcore_repository2 !!! покращена версія
